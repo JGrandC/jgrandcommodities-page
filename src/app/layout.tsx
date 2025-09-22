@@ -13,33 +13,33 @@ const nunito = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Juki Nuts",
-  description: "Healthy, Flavorful, Proudly Ghanaian - Enjoy the Natural, Crunchy & Yummy Juki Nuts Cashews direct from local farms in Ghana to your table.",
-  metadataBase: new URL("https://jukinuts.com"),
+  title: "Jgrand Commodities",
+  description: "JGrand Commodities Ltd is a Ghanaian youth-led agribusiness committed to building a sustainable future through cashew value addition. Established in 2020, the company was created to ensure Ghana captures more value from its cashew industry, rather than exporting raw cashews abroad. Our work is guided by the principles of climate resilience, women empowerment, and the circular economy. With a 0% waste model, we ensure that every part of the cashew is used — from roasted kernels (Juki Nuts) to innovative by-products like cashew butter, cashew milk, and upcycled ingredients for bakeries and granola producers.",
+  metadataBase: new URL("https://jgrandcommodities.com"),
   openGraph: {
-    title: "Juki Nuts",
-    description: "Healthy, Flavorful, Proudly Ghanaian - Enjoy the Natural, Crunchy & Yummy Juki Nuts Cashews direct from local farms in Ghana to your table.",
-    url: "https://jukinuts.com",
-    siteName: "Juki Nuts",
+    title: "Jgrand Commodities",
+    description: "JGrand Commodities Ltd is a Ghanaian youth-led agribusiness committed to building a sustainable future through cashew value addition. Established in 2020, the company was created to ensure Ghana captures more value from its cashew industry, rather than exporting raw cashews abroad. Our work is guided by the principles of climate resilience, women empowerment, and the circular economy. With a 0% waste model, we ensure that every part of the cashew is used — from roasted kernels (Juki Nuts) to innovative by-products like cashew butter, cashew milk, and upcycled ingredients for bakeries and granola producers.",
+    url: "https://jgrandcommodities.com",
+    siteName: "Jgrand Commodities",
     images: [
       {
         url: "/opengraph-image.png",
         width: 800,
         height: 600,
-        alt: "Juki Nuts",
+        alt: "Jgrand Commodities",
         type: "image/jpeg",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Juki Nuts",
-    description: "Healthy, Flavorful, Proudly Ghanaian - Enjoy the Natural, Crunchy & Yummy Juki Nuts Cashews direct from local farms in Ghana to your table.",
+    title: "Jgrand Commodities",
+    description: "JGrand Commodities Ltd is a Ghanaian youth-led agribusiness committed to building a sustainable future through cashew value addition. Established in 2020, the company was created to ensure Ghana captures more value from its cashew industry, rather than exporting raw cashews abroad. Our work is guided by the principles of climate resilience, women empowerment, and the circular economy. With a 0% waste model, we ensure that every part of the cashew is used — from roasted kernels (Juki Nuts) to innovative by-products like cashew butter, cashew milk, and upcycled ingredients for bakeries and granola producers.",
     images: [{
         url: "/twitter-image.png",
         width: 800,
         height: 600,
-        alt: "Juki Nuts",
+        alt: "Jgrand Commodities",
         type: "image/jpeg",
       },
     ],
